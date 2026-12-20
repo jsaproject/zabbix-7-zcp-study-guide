@@ -107,5 +107,10 @@ If one field inside the JSON changes every minute (for example, an uptime timest
 
 ## Practice More
 
-- Free 20-question ZCP 7.0 timed sample (no account required): **[Start free ZCP 7.0 practice exam](https://passitstudy.com/en/demo/?cert=zcp_70&tab=exam#demo)**
-- Full ZCP 7.0 exam blueprint and study pack (743 explained questions in EN/ES/PT): **[PassIT ZCP 7.0 page](https://passitstudy.com/en/certifications/zcp_70/)**
+- Explained sample questions (no sign-up): **[Read ZCP 7.0 practice questions](https://passitstudy.com/en/certifications/zcp_70/practice/)** ([ES](https://passitstudy.com/certifications/zcp_70/practice/) | [PT-BR](https://passitstudy.com/pt-br/certifications/zcp_70/practice/))
+- Free 20-question timed mock exam: **[Start free ZCP 7.0 practice exam](https://passitstudy.com/en/demo/zcp_70/#demo)**
+- Full ZCP 7.0 blueprint and study pack (743 explained questions, flashcards, cheatsheet, and guide in EN/ES/PT, €2.99 one-time for this certification): **[PassIT ZCP 7.0 page](https://passitstudy.com/en/certifications/zcp_70/)**
+
+## Related Free Study Guides
+
+[IAPP AIGP](https://github.com/jsaproject/iapp-aigp-study-guide) · [Microsoft AI-103](https://github.com/jsaproject/azure-ai-103-study-guide) · [AWS AIF-C01](https://github.com/jsaproject/aws-aif-c01-study-guide) · [AWS AIP-C01](https://github.com/jsaproject/aws-aip-c01-study-guide) · [Anthropic Claude Architect (CCAR-F)](https://github.com/jsaproject/anthropic-claude-architect-study-guide) · [Google Cloud Generative AI Leader](https://github.com/jsaproject/gcp-generative-ai-leader-study-guide) · [NVIDIA NCA-GENL](https://github.com/jsaproject/nvidia-nca-genl-study-guide)
